@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生活倒计时</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Jay Studio</h1>
+        <div id="countdown-list"></div>
+        <div class="add-item-form">
+            <input type="text" id="item-name" placeholder="任务名称">
+            <div class="duration-group">
+                <input type="number" id="item-duration" placeholder="时长" min="1">
+                <div class="custom-select" id="custom-unit-select">
+                    <div class="select-selected" data-value="1">天</div>
+                    <div class="select-items select-hide">
+                        <div data-value="1">天</div>
+                        <div data-value="30">月</div>
+                        <div data-value="365">年</div>
+                    </div>
+                </div>
+            </div>
+            <button id="add-item-btn" aria-label="创建任务">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
